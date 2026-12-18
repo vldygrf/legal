@@ -4,7 +4,6 @@ title: Ring of Guns — Privacy Policy
 
 # Privacy Policy: Ring of Guns
 
-Publisher: Vladislav Garifulin
 Last updated: 18 December 2026
 
 ## Summary

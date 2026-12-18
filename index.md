@@ -2,7 +2,7 @@
 title: Support
 ---
 
-# Games by Vladislav Garifulin
+# Games
 
 ## Support
 

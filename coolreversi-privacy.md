@@ -4,7 +4,6 @@ title: Cool Reversi — Privacy Policy
 
 # Privacy Policy: Cool Reversi
 
-Publisher: Vladislav Garifulin
 Last updated: 18 December 2026
 
 ## Summary

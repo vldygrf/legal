@@ -4,7 +4,6 @@ title: Takuzu — Privacy Policy
 
 # Privacy Policy: Takuzu
 
-Publisher: Vladislav Garifulin
 Last updated: 18 December 2026
 
 ## Summary
